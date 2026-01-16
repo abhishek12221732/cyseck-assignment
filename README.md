@@ -1,4 +1,4 @@
-# CySecK Fullstack Developer Challenge 1: OTP Authentication
+# OTP Authentication Challenge
 
 This is a minimal, hand-crafted web application designed to demonstrate a secure OTP-based login flow. It implements a 3-strike blocking mechanism and session management using a React frontend and Node.js backend.
 
